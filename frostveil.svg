@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 540" preserveAspectRatio="none">
+<defs>
+<radialGradient id="ground"><stop stop-color="#c3e7ef"/><stop offset=".72" stop-color="#6795bf"/><stop offset="1" stop-color="#293c67"/></radialGradient>
+<filter id="dust"><feTurbulence type="fractalNoise" baseFrequency=".42" numOctaves="3"/></filter>
+<g id="peak" stroke="#293c67" stroke-width="2" stroke-linejoin="round">
+ <path fill="#6795bf" d="M-86 0l28-52 17-4 34-74 23 22 26 60 14-5L89 2 3-12Z"/>
+ <path fill="#293c67" d="M-7-130L8-66 0-55 22-16l67 18-33-55-14 5-26-60Z"/>
+ <path fill="#c3e7ef" stroke="none" d="M-51-42l44-86 21 23 18 43-24-24 2 13-18-19-18 31 2-15Z"/>
+</g>
+<g id="tree"><ellipse rx="21" ry="5" fill="#293c67" opacity=".42"/><path stroke="#293c67" stroke-width="5" d="M0 0v-38"/>
+<path fill="#293c67" d="M0-78l-13 36h5l-14 20 10-2-15 18h54L12-24l10 2L8-42h5Z"/><path fill="#dcfbff" d="M0-78L-13-42l12-7 14 7ZM0-44l-22 22 22-9 22 9Z"/>
+</g>
+<g id="hall" stroke="#293c67" stroke-width="3"><path d="M-45 0v-85h90V0Z" fill="#c3e7ef"/>
+<path fill="#293c67" d="M-14 0v-35q14-25 28 0V0Z"/><path d="M-33-72v20m66-20v20" stroke-width="8"/>
+<path fill="#524b94" d="M-64-79L0-172 64-79 0-91Z"/><path fill="#dcfbff" d="M-40-114L0-172l24 76L0-119Z"/>
+</g></defs>
+<path fill="url(#ground)" d="M0 0h1200v540H0Z"/>
+<g fill="none" stroke="#dcfbff" stroke-width="2" opacity=".42">
+<path transform="translate(0 0)" d="M0 190Q182 129 258 206T555 210T861 157T1200 129M0 411Q120 364 298 410T566 397T880 381T1200 417"/>
+<path transform="translate(0 15)" d="M0 190Q182 129 258 206T555 210T861 157T1200 129M0 411Q120 364 298 410T566 397T880 381T1200 417"/>
+<path transform="translate(0 30)" d="M0 190Q182 129 258 206T555 210T861 157T1200 129M0 411Q120 364 298 410T566 397T880 381T1200 417"/>
+<path transform="translate(0 45)" d="M0 190Q182 129 258 206T555 210T861 157T1200 129M0 411Q120 364 298 410T566 397T880 381T1200 417"/>
+</g>
+<path fill="#386794" stroke="#bdeaff" stroke-width="10" d="M65 304Q174 185 350 266T592 202Q690 110 904 193T1116 370Q1030 475 714 381T329 419Q49 483 65 304Z"/><path fill="#7dafd5" d="M85 322l161-81 231 67-69 52-258 57zm405-26 220-129 200 54-60 76-232 36zm390 18 53-85 156 113-88 67-240-61z"/>
+<use xlink:href="#peak" transform="translate(30 80) scale(0.75)"/>
+<use xlink:href="#peak" transform="translate(175 80) scale(0.75)"/>
+<use xlink:href="#peak" transform="translate(320 79) scale(1)"/>
+<use xlink:href="#peak" transform="translate(465 106) scale(1)"/>
+<use xlink:href="#peak" transform="translate(610 91) scale(1)"/>
+<use xlink:href="#peak" transform="translate(755 112) scale(1.15)"/>
+<use xlink:href="#peak" transform="translate(900 108) scale(1)"/>
+<use xlink:href="#peak" transform="translate(1045 68) scale(0.75)"/>
+<use xlink:href="#tree" transform="translate(77 198) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(111 189) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(85 227) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(99 208) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(27 235) scale(1)"/>
+<use xlink:href="#tree" transform="translate(339 341) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(244 344) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(279 344) scale(1)"/>
+<use xlink:href="#tree" transform="translate(317 379) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(337 376) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(510 119) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(506 115) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(582 121) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(523 123) scale(1)"/>
+<use xlink:href="#tree" transform="translate(582 113) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(634 476) scale(1)"/>
+<use xlink:href="#tree" transform="translate(604 471) scale(1)"/>
+<use xlink:href="#tree" transform="translate(612 471) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(586 452) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(596 463) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(843 271) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(844 296) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(787 262) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(857 276) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(853 285) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(946 488) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(930 492) scale(1)"/>
+<use xlink:href="#tree" transform="translate(922 451) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(980 457) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(950 446) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(1094 404) scale(0.6)"/>
+<use xlink:href="#tree" transform="translate(1083 371) scale(0.85)"/>
+<use xlink:href="#tree" transform="translate(1075 403) scale(1)"/>
+<use xlink:href="#tree" transform="translate(1177 385) scale(1)"/>
+<use xlink:href="#tree" transform="translate(1130 413) scale(1)"/>
+<use xlink:href="#tree" transform="translate(12 512) scale(1)"/>
+<use xlink:href="#tree" transform="translate(60 523) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(108 543) scale(1)"/>
+<use xlink:href="#tree" transform="translate(156 495) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(204 500) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(252 533) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(300 533) scale(1)"/>
+<use xlink:href="#tree" transform="translate(348 517) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(396 538) scale(1)"/>
+<use xlink:href="#tree" transform="translate(444 500) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(492 540) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(540 527) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(588 539) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(636 493) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(684 527) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(732 514) scale(1)"/>
+<use xlink:href="#tree" transform="translate(780 514) scale(1)"/>
+<use xlink:href="#tree" transform="translate(828 496) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(876 538) scale(1)"/>
+<use xlink:href="#tree" transform="translate(924 549) scale(0.8)"/>
+<use xlink:href="#tree" transform="translate(972 549) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(1020 516) scale(1.2)"/>
+<use xlink:href="#tree" transform="translate(1068 537) scale(1)"/>
+<use xlink:href="#tree" transform="translate(1116 520) scale(1)"/>
+<use xlink:href="#tree" transform="translate(1164 496) scale(1)"/>
+<use xlink:href="#hall" transform="translate(949 245) scale(0.82)"/>
+<use xlink:href="#hall" transform="translate(1130 245) scale(0.82)"/>
+<use xlink:href="#hall" transform="translate(1040 217) scale(1.2)"/>
+<use xlink:href="#hall" transform="translate(421 193) scale(0.8)"/>
+<path filter="url(#dust)" opacity=".14" d="M0 0h1200v540H0Z"/></svg>

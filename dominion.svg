@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 540" preserveAspectRatio="none">
+<defs>
+ <radialGradient id="earth"><stop stop-color="#ba915f"/><stop offset=".7" stop-color="#78584a"/><stop offset="1" stop-color="#292e38"/></radialGradient>
+ <linearGradient id="metal"><stop stop-color="#393644"/><stop offset=".5" stop-color="#726553"/><stop offset=".52" stop-color="#454049"/><stop offset="1" stop-color="#282832"/></linearGradient>
+ <filter id="dust"><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="4"/></filter>
+ <g id="rock" stroke="#382e32" stroke-width="3"><path fill="#816553" d="M-115 0l63-77 19-3 27-55 21 10 45 73 12-3 43 54L7-15Z"/><path fill="#413940" d="M-6-135l21 10 45 73 12-3 43 54L7-15l28-8-42-44 16-11Z"/><path fill="#c19768" stroke="none" d="M-96-12l46-61 20-3 23-51-16 63-24 7Z"/></g>
+ <g id="stack">
+ <path d="M-23 0l10-88h26L23 0Z" fill="url(#metal)" stroke="#302730" stroke-width="4"/>
+ <path stroke="#d09355" stroke-width="5" d="M-18-87h36M-17-71h34M-20-21h40"/>
+ <path d="M-12-90q-32-33 4-51t-12-45q59 13 35 56t-3 40Z" fill="#372c33" opacity=".62"/>
+ <path d="M-10-90q-8-9 7-29l11 29" fill="#ffb449"/>
+ </g>
+ <g id="fort">
+ <path d="M-136 0v-71h274V0Z" fill="#56484a" stroke="#302a35" stroke-width="5"/>
+ <path stroke="#c2875a" stroke-width="10" stroke-dasharray="18 10" d="M-136-71h272"/>
+ <use xlink:href="#stack" x="-94"/><use xlink:href="#stack" x="94"/>
+ <path d="M-60 0v-110l-16-17h152l-16 17V0Z" fill="url(#metal)" stroke="#2c2831" stroke-width="5"/>
+ <path fill="#211e27" stroke="#ebb161" stroke-width="4" d="M-31 0v-69L0-97l31 28V0Z"/>
+ <path d="M-17-54h34m-34 15h34m-34 15h34" stroke="#e97e37" stroke-width="6"/>
+ </g>
+ <pattern id="wall" width="42" height="24" patternUnits="userSpaceOnUse"><path fill="#47424a" stroke="#262330" stroke-width="3" d="M0 0h42v24H0ZM21 0v24"/></pattern>
+</defs>
+<path fill="url(#earth)" d="M0 0h1200v540H0Z"/>
+<g fill="none" stroke="#dd9a61" stroke-width="2" opacity=".4"><path d="M0 196Q150 240 245 75T600 100T945 74M0 180Q150 224 245 59T600 84T945 58M62 530Q288 190 450 420T884 422T1230 365M62 550Q288 210 450 440T884 442T1230 385"/></g>
+<use xlink:href="#rock" x="142" y="104"/><use xlink:href="#rock" x="261" y="89"/><use xlink:href="#rock" x="587" y="128"/><use xlink:href="#rock" x="720" y="89"/><use xlink:href="#rock" x="893" y="108"/>
+<path d="M638-20q137 140 48 230T674 560" stroke="#413032" stroke-width="80" fill="none"/>
+<path d="M638-20q137 140 48 230T674 560" stroke="#d4582d" stroke-width="53" fill="none"/>
+<path d="M638-20q137 140 48 230T674 560" stroke="#ffb34c" stroke-width="17" stroke-dasharray="70 12 12 19" fill="none"/>
+<path d="M530 316h188v88H530Z" fill="url(#wall)" stroke="#d39552" stroke-width="5"/>
+<use xlink:href="#fort" transform="translate(420 149) scale(.68)"/>
+<use xlink:href="#fort" transform="translate(1058 219) scale(1.1)"/>
+<use xlink:href="#fort" transform="translate(110 294) scale(.7)"/>
+<use xlink:href="#stack" x="352" y="385"/><use xlink:href="#stack" x="298" y="402"/>
+<use xlink:href="#rock" x="128" y="535"/><use xlink:href="#rock" x="289" y="562"/><use xlink:href="#rock" x="427" y="496"/><use xlink:href="#rock" x="968" y="548"/><use xlink:href="#rock" x="1100" y="489"/><use xlink:href="#rock" x="1190" y="522"/>
+<path filter="url(#dust)" opacity=".2" d="M0 0h1200v540H0Z"/>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 540" preserveAspectRatio="none">
+<defs>
+ <radialGradient id="cave"><stop stop-color="#708884"/><stop offset=".65" stop-color="#37474d"/><stop offset="1" stop-color="#18242e"/></radialGradient>
+ <radialGradient id="light"><stop stop-color="#40ffeb" stop-opacity=".68"/><stop offset="1" stop-color="#40e4ff" stop-opacity="0"/></radialGradient>
+ <g id="crystals">
+  <ellipse cy="-23" rx="91" ry="90" fill="url(#light)"/>
+  <path d="M-14 0l-29-26-2-23 24 9 12 21-7-51 16-22 15 24-8 47 17-36 20-6-4 26L18 0Z" fill="#238c99" stroke="#95fff4" stroke-width="2"/>
+  <path d="M0-92l4 25-7 62-13-65zm44 29-16 21L13-6l11-51zm-89 14 21 15 13 29-32-21z" fill="#72e6d2"/>
+  <path d="M-53 2l15-14 19 4 9-9L8-6l23-7 17 14z" fill="#202e35"/>
+ </g>
+ <g id="cliff">
+  <path fill="#14212b" d="M0 0v95l33-35 13 15 22-18 30 42 54-76 18 16 38-24 49 61 43-16V0Z"/>
+  <path fill="#314047" d="M0 85l33-33 13 14 23-17 28 40-1-51-37-25-27 13zM153 16l16 17 39-25 48 60-24-68h-72z"/>
+ </g>
+ <g id="door"><path d="M-77 0v-93l43-45h68l43 45V0Z" fill="#68615c" stroke="#242e35" stroke-width="6"/><path d="M-51 0v-83l28-30h46l28 30V0Z" fill="#0b1923" stroke="#eba45b" stroke-width="4"/><path d="M0-151l16 24-16 23-16-23Z" fill="#ffa444" stroke="#ffdc90" stroke-width="3"/></g>
+</defs>
+<path fill="url(#cave)" d="M0 0h1200v540H0z"/>
+<path fill="#233039" stroke="#47575a" stroke-width="6" d="M0 201l102 19 105-9 116 45 90-6 59 23 165-33 75 14 169-46 46 46-55 49-171 10-100-21-130 48-203-62-168 18L0 257Z"/>
+<path fill="#12252d" d="M0 233l160 11 84-5 125 38 209 12 113-26 124-8-117 44-117-16-92 35-185-39-154-16Z"/>
+<use xlink:href="#cliff"/><use xlink:href="#cliff" x="300"/><use xlink:href="#cliff" x="600"/><use xlink:href="#cliff" x="900"/>
+<g transform="translate(1200 540) rotate(180)"><use xlink:href="#cliff"/><use xlink:href="#cliff" x="300"/><use xlink:href="#cliff" x="600"/><use xlink:href="#cliff" x="900"/></g>
+<use xlink:href="#door" transform="translate(138 185) scale(.92)"/>
+<use xlink:href="#crystals" x="41" y="290"/><use xlink:href="#crystals" transform="translate(252 257) scale(.72)"/>
+<use xlink:href="#crystals" x="475" y="305"/><use xlink:href="#crystals" transform="translate(756 262) scale(.8)"/>
+<use xlink:href="#crystals" x="1130" y="167"/><use xlink:href="#crystals" x="1096" y="479"/>
+<use xlink:href="#crystals" transform="translate(606 537) scale(.7)"/><use xlink:href="#crystals" transform="translate(210 538) scale(.96)"/>
+</svg>

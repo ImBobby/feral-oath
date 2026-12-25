@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 540" preserveAspectRatio="none">
+<defs>
+ <radialGradient id="land"><stop stop-color="#dfbb73"/><stop offset=".6" stop-color="#b68755"/><stop offset="1" stop-color="#604339"/></radialGradient>
+ <linearGradient id="water" x2="1" y2=".3"><stop stop-color="#255662"/><stop offset=".55" stop-color="#489694"/><stop offset="1" stop-color="#193e50"/></linearGradient>
+ <filter id="paper"><feTurbulence type="fractalNoise" baseFrequency=".35" numOctaves="4" stitchTiles="stitch"/></filter>
+ <g id="peak" stroke="#374539" stroke-linejoin="round" stroke-width="2">
+  <path fill="#b8aa78" d="M-67 0l27-37 7-3 15-29 6-2 14-32 27 49 9 6L68 0l-37-5-22 6-28-6Z"/>
+  <path fill="#58634f" stroke="none" d="M2-100l7 49-10 9 15 39 18-4L65-2 37-46 28-52z"/>
+  <path fill="#e5d6a6" stroke="none" d="M-32-42l16-26 5-1L2-99l24 45-14-10-2 15-11-15-17 16 3-10z"/>
+  <path stroke-width="1.5" fill="none" d="M-39-18l14-19m-3 18 11-15-2 9 12-18M29-25l12 14m-9-25 9 13"/>
+ </g>
+ <g id="pine" stroke="#233e32" stroke-width="1.6" stroke-linejoin="round">
+  <ellipse cx="6" cy="0" rx="15" ry="5" fill="#192c24" opacity=".33" stroke="none"/>
+  <path d="M0 2v-17" stroke-width="4"/>
+  <path fill="currentColor" d="M0-53l-9 21 4-1-8 15 6-2-10 14Q0 0 17-6L7-20l6 2-9-15 5 1Z"/>
+  <path fill="#162f2b" stroke="none" opacity=".48" d="M0-50v46l14-3-10-15 7 2-10-16 6 2Z"/>
+  <path d="M-3-7l-10-1 10-15-5 1" fill="none" stroke="#edd38d" opacity=".4"/>
+ </g>
+ <g id="wood">
+  <use xlink:href="#pine" x="7" y="-23"/><use xlink:href="#pine" x="38" y="-31" color="#ac573c"/>
+  <use xlink:href="#pine" x="68" y="-17"/><use xlink:href="#pine" x="20" y="-5"/>
+  <use xlink:href="#pine" x="48"/><use xlink:href="#pine" x="85" y="9" color="#bc733d"/>
+ </g>
+ <path id="river" d="M840-20Q854 74 944 114T1010 354Q984 434 1135 570"/>
+ <g id="bridge" stroke="#493d2a" stroke-width="3">
+  <path fill="#bc8c55" d="M-56-17H56v34H-56z"/>
+  <path d="M-46-17v34m12-34v34m12-34v34m12-34v34M2-17v34m12-34v34m12-34v34m12-34v34m12-34v34" stroke-width="2"/>
+  <path d="M-57-13H57M-57 13H57" stroke="#fbd490"/>
+ </g>
+ <g id="watch" stroke="#3a3631" stroke-width="2">
+  <path fill="#b3a47e" d="M-17 0v-56l-5-8h44l-5 8V0Z"/>
+  <path fill="#645747" d="M5-55h12V0H5Z"/>
+  <path fill="#993b2b" d="M-24-64l24-37 24 37Z"/>
+  <path d="M0-100v-22M-6-45v10M-6-27v10" stroke-width="4"/>
+  <path fill="#ba3529" d="M0-122l30 7-30 6z"/>
+ </g>
+<g id="tent" stroke="#60362d" stroke-width="3"><path d="M0 0l36-57 56 4L124 4Z" fill="#af5833"/><path d="M0 0l36-57 35 59Z" fill="#ffcd81"/><path fill="#492b2a" d="M22 0l14-42L49 0Z"/></g>
+</defs>
+<path fill="url(#land)" d="M0 0h1200v540H0z"/>
+<g color="#764131"><use xlink:href="#wood" transform="translate(0 145) scale(1)"/>
+<use xlink:href="#wood" transform="translate(85 131) scale(1)"/>
+<use xlink:href="#wood" transform="translate(170 130) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(320 86) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(405 69) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(490 53) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(575 76) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(628 98) scale(1)"/>
+<use xlink:href="#wood" transform="translate(713 104) scale(1)"/>
+<use xlink:href="#wood" transform="translate(798 97) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(0 263) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(355 120) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(440 121) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(550 202) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(815 213) scale(1)"/>
+<use xlink:href="#wood" transform="translate(1140 129) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(190 372) scale(1)"/>
+<use xlink:href="#wood" transform="translate(275 394) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(584 385) scale(1)"/>
+<use xlink:href="#wood" transform="translate(669 362) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(1067 428) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(1152 423) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(0 504) scale(1)"/>
+<use xlink:href="#wood" transform="translate(85 480) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(170 499) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(255 507) scale(1)"/>
+<use xlink:href="#wood" transform="translate(340 477) scale(1)"/>
+<use xlink:href="#wood" transform="translate(425 492) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(624 547) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(709 527) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(794 535) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(879 529) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(964 529) scale(0.85)"/>
+<use xlink:href="#wood" transform="translate(1049 547) scale(1.25)"/>
+<use xlink:href="#wood" transform="translate(1134 547) scale(0.85)"/>
+</g>
+<use xlink:href="#peak" x="604" y="112"/><use xlink:href="#peak" x="686" y="103"/>
+<use xlink:href="#tent" x="763" y="355"/><use xlink:href="#tent" transform="translate(814 306) scale(.66)"/>
+<g fill="none"><use xlink:href="#river" stroke="#664433" stroke-width="106"/><use xlink:href="#river" stroke="#e6ba77" stroke-width="99"/><use xlink:href="#river" stroke="url(#water)" stroke-width="85"/><use xlink:href="#river" stroke="#96cebb" stroke-width="3" stroke-dasharray="12 32 21 22" x="16"/></g>
+<use xlink:href="#bridge" transform="translate(1021 236) rotate(-26) scale(1.35)"/>
+<path filter="url(#paper)" opacity=".18" d="M0 0h1200v540H0z"/>
+</svg>
